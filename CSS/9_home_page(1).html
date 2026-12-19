@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page </title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f0f8ff;
+        }
+        nav{
+            background-color: #333;
+            padding: 20px;
+            text-align: center;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+        }
+        nav a:hover{
+            color: yellowgreen;
+        }
+        .home{
+            text-align: center;
+            padding: 60px;
+            background-color: lightblue;
+        }
+        .home h1{
+           font-size: 40px;
+           color: #333;
+        }
+        .home p{
+            font-size: 18px;
+        }
+        .home button{
+            padding: 12px 25px;
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+        .card
+        {
+            background-color: white;
+            padding: 25px;
+            width: 200px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        .card:hover{
+            background-color: lightyellow;
+        }
+        footer{
+            background-color: #333;
+            padding: 15px;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">home</a>
+         <a href="#">about</a>
+          <a href="#">services</a>
+           <a href="#">contact</a>
+    </nav>
+    <div class="container">
+        <div class="card">
+            <h2>html</h2>
+            <p>create the structure of a website.</p>
+        </div>
+        <div class="card">
+            <h2>css</h2>
+            <p>make you website beautiful.</p>
+        </div>
+        <div class="card">
+            <h2>javascript</h2>
+            <p> add functinality to your website</p>
+        </div>
+    </div>
+    <footer>
+        <p>&#xa9;my website all rights reserved</p>
+    </footer>
+</body>
+</html>
